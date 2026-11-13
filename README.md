@@ -1,5 +1,9 @@
-# Le mie diete — GitHub Pages
+# Le mie diete
 
-Carica **tutti i file** nella radice del repository. In **Settings → Pages**, scegli **Deploy from a branch**, branch **main**, cartella **/(root)** e salva. Apri `https://mrflower0.github.io/NOME-REPOSITORY/` da Chrome su Android e usa **Installa app** (o **Aggiungi a schermata Home**). Apri le due diete una volta con Internet per verificare il caricamento; poi prova in modalità aereo.
+PWA statica per GitHub Pages con tre schede: Armando, Mamma e Rosanna.
 
-⚠️ GitHub Pages pubblica i contenuti sul web: chiunque conosca l’indirizzo può leggere le diete. Non caricare documenti o dati personali se non vuoi renderli pubblici.
+Caricare **tutti i file nella radice** del repository `le-mie-diete`, sostituendo quelli esistenti. Impostare Pages su `main` e `/(root)`.
+
+La cache offline è aggiornata alla versione `diete-offline-v2`. Dopo la pubblicazione aprire l’app online, attendere l’aggiornamento e riaprirla; poi verificare offline.
+
+I contenuti su GitHub Pages pubblico sono accessibili a chiunque conosca il link.
